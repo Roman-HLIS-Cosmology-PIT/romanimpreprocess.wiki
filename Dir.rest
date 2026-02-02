@@ -1,0 +1,3 @@
+This directory contains the following test files:
+
+- Sample "truth file" (from OpenUniverse 2024, for testing): `here <https://github.com/Roman-HLIS-Cosmology-PIT/romanimpreprocess/wiki/test-files/Roman_WAS_truth_H158_887_11.fits.gz>`_
