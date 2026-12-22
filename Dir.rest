@@ -1,3 +1,7 @@
 This directory contains the following test files:
 
 - Sample "truth file" (from OpenUniverse 2024, for testing): `here <https://github.com/Roman-HLIS-Cosmology-PIT/romanimpreprocess/wiki/test-files/Roman_WAS_truth_H158_887_11.fits.gz>`_
+
+- Cropped simulated L1 file `here <https://github.com/Roman-HLIS-Cosmology-PIT/romanimpreprocess/wiki/test-files/test2_sim_L1_F184_163_4.asdf.gz>`_
+
+- Summary files for gain/IPC script test `here <https://github.com/Roman-HLIS-Cosmology-PIT/romanimpreprocess/wiki/test-files/summaries.tar.gz>`_
